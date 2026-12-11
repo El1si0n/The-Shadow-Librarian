@@ -1,17 +1,14 @@
 ---
-name: Suggestion de fonctionnalité
-about: Proposer une idée d'amélioration, un événement narratif, un succès ou un équilibrage
+name: Suggestion
+about: Proposer une fonctionnalité ou une amélioration
 title: "[Idée] "
 labels: enhancement
 assignees: ""
 ---
 
-## Idée proposée
-Décrivez la fonctionnalité, l'événement narratif ou l'amélioration envisagée.
+## Idée
+Décrivez la fonctionnalité, l'événement ou l'équilibrage proposé.
 
-## Pourquoi cet ajout serait intéressant ?
-Expliquez comment cela enrichit l'expérience de jeu, l'ambiance ou l'équilibrage.
-
-## Détails ou exemples (optionnel)
-- **Phase concernée :** (Phase 1 / Phase 2 / Phase 3 / Général)
-- **Mécanique / Texte suggéré :** ...
+## Détails (optionnel)
+- Phase concernée :
+- Comportement ou texte envisagé :
