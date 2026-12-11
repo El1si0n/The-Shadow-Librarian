@@ -1,36 +1,20 @@
-# Contribuer à The Shadow Librarian
+# Contribuer
 
-Merci de votre intérêt pour **The Shadow Librarian** ! Toute aide est la bienvenue, qu'il s'agisse de signaler un bug, d'améliorer l'équilibrage, de proposer de nouveaux événements narratifs ou d'ajouter des effets sonores.
+## Signaler un bug ou proposer une idée
 
-## 🐛 Signaler un bug ou proposer une idée
+Vérifiez d'abord que le sujet n'existe pas déjà dans les [Issues](https://github.com/El1si0n/The-Shadow-Librarian/issues), puis utilisez le modèle adapté (bug ou suggestion).
 
-Avant d'ouvrir une nouvelle issue, vérifiez rapidement qu'elle n'existe pas déjà dans l'onglet [Issues](https://github.com/El1si0n/The-Shadow-Librarian/issues).
+## Proposer une Pull Request
 
-- Pour un dysfonctionnement : utilisez le modèle **Rapport de bug** et précisez votre navigateur ainsi que les étapes pour reproduire le problème.
-- Pour une suggestion (nouvel événement, recherche, succès, amélioration UI) : utilisez le modèle **Suggestion de fonctionnalité**.
-
-## 🛠️ Proposer une modification (Pull Request)
-
-1. **Forkez** le dépôt et clonez votre fork en local :
+1. Forkez le dépôt et créez une branche :
    ```bash
-   git clone https://github.com/<votre-pseudo>/The-Shadow-Librarian.git
-   cd The-Shadow-Librarian
+   git checkout -b fix/ma-correction
    ```
-2. **Créez une branche dédiée** à votre changement :
-   ```bash
-   git checkout -b feat/ma-fonctionnalite
-   # ou fix/correction-bug
-   ```
-3. **Testez vos changements localement** dans votre navigateur :
-   ```bash
-   python3 -m http.server 8080
-   ```
-   Vérifiez qu'il n'y a aucune erreur dans la console développeur et que la sauvegarde/chargement (`localStorage`) fonctionne toujours correctement.
-4. **Rédigez des commits clairs** en suivant si possible les [Conventional Commits](https://www.conventionalcommits.org/fr/) (`feat:`, `fix:`, `docs:`, `style:`, `refactor:`).
-5. **Poussez votre branche** et ouvrez une **Pull Request** vers `main` en décrivant clairement ce que vous avez modifié.
+2. Testez en local (`python3 -m http.server 8080`) sans erreur dans la console et en vérifiant la sauvegarde `localStorage`.
+3. Mettez à jour [WIKI.md](./WIKI.md) si vous modifiez des améliorations, recherches, événements ou succès.
+4. Ouvrez une Pull Request vers `main` avec une description claire des changements.
 
-## 🎨 Bonnes pratiques du projet
+## Règles simples
 
-- **Zéro dépendance externe** : le projet reste en HTML5 / CSS3 / JavaScript Vanilla (ES6+).
-- **Cohérence artistique** : respectez la direction **Dark Gothic / PS1** décrite dans [Game Assets Design.md](./Game%20Assets%20Design.md).
-- **Documentation à jour** : si vous ajoutez ou modifiez une amélioration, une recherche, un événement ou un succès, pensez à mettre à jour [WIKI.md](./WIKI.md).
+- Rester en HTML5 / CSS3 / JavaScript vanilla (pas de dépendances externes).
+- Garder la cohérence visuelle définie dans [Game Assets Design.md](./Game%20Assets%20Design.md).
